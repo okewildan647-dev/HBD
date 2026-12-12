@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kejutan ulang tahun spesial untuk Konccet — penuh cinta, kue, kenangan, dan harapan. 12 Desember.">
+  <meta name="theme-color" content="#ffd9e8">
+  <title>Happy Birthday, Konccet! ♥</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%97%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="is-locked">
+
+  <canvas id="fxCanvas" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <audio id="birthdayAudio" src="assets/music/birthday.mp3" loop preload="none"></audio>
+
+  <!-- ================= OPENING ================= -->
+  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Kejutan ulang tahun untuk Konccet">
+    <canvas id="introCanvas" class="intro__canvas" aria-hidden="true"></canvas>
+    <div class="intro__halo intro__halo--one" aria-hidden="true"></div>
+    <div class="intro__halo intro__halo--two" aria-hidden="true"></div>
+
+    <div class="intro__content">
+      <p class="intro__eyebrow"><span>✦</span> A little surprise, made with love <span>✦</span></p>
+      <p class="intro__title">Something Special</p>
+      <p class="intro__for">for</p>
+      <h1 class="intro__name"><span id="typedName"></span><span class="intro__caret" aria-hidden="true"></span></h1>
+      <p class="intro__date">12 · 12 · a day made for you</p>
+      <button class="btn btn--primary btn--glow intro__btn" id="openSurprise" type="button">
+        Open Your Surprise <span class="btn__icon" aria-hidden="true">🎁</span>
+      </button>
+      <p class="intro__note">Best enjoyed with a smile &amp; the sound on</p>
+    </div>
+
+    <span class="intro__spark intro__spark--1" aria-hidden="true">✦</span>
+    <span class="intro__spark intro__spark--2" aria-hidden="true">♥</span>
+    <span class="intro__spark intro__spark--3" aria-hidden="true">✦</span>
+    <span class="intro__spark intro__spark--4" aria-hidden="true">♥</span>
+  </div>
+
+  <!-- ================= SITE ================= -->
+  <div class="site-shell" id="siteShell" inert>
+    <header class="topbar">
+      <a class="brand" href="#home">Konccet <span aria-hidden="true">♡</span></a>
+      <nav class="topbar__nav" aria-label="Navigasi utama">
+        <a href="#cake">Cake</a>
+        <a href="#letter">Letter</a>
+        <a href="#gallery">Memories</a>
+        <a href="#finale">Celebrate</a>
+      </nav>
+    </header>
+
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Music: putar musik latar">
+      <span class="music-toggle__disc">
+        <span class="music-toggle__note" aria-hidden="true">♪</span>
+        <span class="music-toggle__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      </span>
+      <span class="music-toggle__label">Music</span>
+    </button>
+
+    <main id="main">
+
+      <!-- ================= HERO ================= -->
+      <section class="hero" id="home">
+        <div class="hero__wash" aria-hidden="true"></div>
+        <div class="hero__grid" aria-hidden="true"></div>
+
+        <div class="hero__inner">
+          <div class="hero__copy" data-reveal>
+            <p class="pill"><span class="pill__dot" aria-hidden="true"></span> 12 December · A special day</p>
+            <h1 class="hero__title">
+              Happy <span class="script">Birthday</span>,<br>
+              Konccet<span class="heart-accent" aria-hidden="true">!</span>
+            </h1>
+            <p class="hero__sub">
+              12 December, a special day for someone special. Today the whole universe feels a little softer, a little brighter — simply because of you.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#cake">Let's Celebrate <span class="btn__icon" aria-hidden="true">✨</span></a>
+              <a class="btn btn--ghost" href="#letter">Read my letter <span class="btn__icon" aria-hidden="true">💌</span></a>
+            </div>
+            <div class="hero__meta" aria-hidden="true">
+              <div class="hero__meta-item"><strong>12</strong><span>December</span></div>
+              <span class="hero__meta-line"></span>
+              <p>my favorite day,<br>my favorite person</p>
+            </div>
+          </div>
+
+          <div class="hero__art" data-reveal>
+            <div class="art-scene">
+              <span class="twinkle twinkle--1" aria-hidden="true">✦</span>
+              <span class="twinkle twinkle--2" aria-hidden="true">✦</span>
+              <span class="twinkle twinkle--3" aria-hidden="true">✧</span>
+              <span class="twinkle twinkle--4" aria-hidden="true">✦</span>
+
+              <div class="balloon balloon--1" aria-hidden="true">
+                <span class="balloon__body"></span><span class="balloon__string"></span>
+              </div>
+              <div class="balloon balloon--2" aria-hidden="true">
+                <span class="balloon__body"></span><span class="balloon__string"></span>
+              </div>
+              <div class="balloon balloon--3" aria-hidden="true">
+                <span class="balloon__body"></span><span class="balloon__string"></span>
+              </div>
+
+              <div class="gift-wrap" data-tilt>
+                <div class="gift-3d">
+                  <div class="gift-box__lid">
+                    <span class="bow">
+                      <span class="bow__loop bow__loop--left"></span>
+                      <span class="bow__loop bow__loop--right"></span>
+                      <span class="bow__knot"></span>
+                    </span>
+                  </div>
+                  <div class="gift-box__body">
+                    <span class="gift-box__ribbon gift-box__ribbon--v"></span>
+                    <span class="gift-box__ribbon gift-box__ribbon--h"></span>
+                    <span class="gift-box__shine"></span>
+                    <span class="gift-box__tag">k</span>
+                  </div>
+                </div>
+                <div class="gift-ground"></div>
+              </div>
+
+              <span class="floaty floaty--heart floaty--1" aria-hidden="true">♥</span>
+              <span class="floaty floaty--heart floaty--2" aria-hidden="true">♥</span>
+              <span class="floaty floaty--star floaty--3" aria-hidden="true">★</span>
+              <span class="floaty floaty--heart floaty--4" aria-hidden="true">♡</span>
+            </div>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#cake">
+          <span class="scroll-cue__mouse"><i></i></span>
+          <span>scroll to celebrate</span>
+        </a>
+      </section>
+
+      <!-- ================= CAKE ================= -->
+      <section class="section cake-section" id="cake">
+        <div class="section__heading" data-reveal>
+          <p class="eyebrow">Make a wish</p>
+          <h2>Your Birthday <span class="script">Cake</span></h2>
+          <p class="section__lead">Tiga lilin, tiga harapan, dan satu doa yang sama: semoga kamu selalu bahagia.</p>
+        </div>
+
+        <div class="cake-stage" data-reveal>
+          <div class="cake-glow" aria-hidden="true"></div>
+
+          <div class="cake-scene" id="cakeScene" tabindex="0" role="group" aria-roledescription="3D birthday cake" aria-label="Kue ulang tahun tiga tingkat dengan tiga lilin menyala. Geser atau gunakan tombol panah untuk memutar kue.">
+            <div class="cake-rotor" id="cakeRotor">
+              <div class="cake" id="cakeModel">
+                <div class="cake__layer cake__layer--bottom">
+                  <span class="layer-side"></span>
+                  <span class="layer-top"></span>
+                  <span class="layer-frosting"></span>
+                  <span class="berry berry--1"><i></i></span>
+                  <span class="berry berry--2"><i></i></span>
+                  <span class="berry berry--3"><i></i></span>
+                  <span class="dollop dollop--1"></span>
+                  <span class="dollop dollop--2"></span>
+                  <span class="dollop dollop--3"></span>
+                  <span class="sprinkles" aria-hidden="true"></span>
+                </div>
+
+                <div class="cake__layer cake__layer--middle">
+                  <span class="layer-side"></span>
+                  <span class="layer-top"></span>
+                  <span class="layer-frosting"></span>
+                  <span class="berry berry--1"><i></i></span>
+                  <span class="berry berry--2"><i></i></span>
+                  <span class="dollop dollop--1"></span>
+                  <span class="dollop dollop--2"></span>
+                </div>
+
+                <div class="cake__layer cake__layer--top">
+                  <span class="layer-side"></span>
+                  <span class="layer-top"></span>
+                  <span class="layer-frosting"></span>
+                  <span class="berry berry--1"><i></i></span>
+                  <span class="dollop dollop--1"></span>
+                </div>
+
+                <div class="cake__candles" aria-hidden="true">
+                  <span class="candle candle--1">
+                    <span class="candle__body"></span><span class="candle__wick"></span>
+                    <span class="candle__flame"></span><span class="candle__smoke"></span>
+                  </span>
+                  <span class="candle candle--2">
+                    <span class="candle__body"></span><span class="candle__wick"></span>
+                    <span class="candle__flame"></span><span class="candle__smoke"></span>
+                  </span>
+                  <span class="candle candle--3">
+                    <span class="candle__body"></span><span class="candle__wick"></span>
+                    <span class="candle__flame"></span><span class="candle__smoke"></span>
+                  </span>
+                </div>
+
+                <div class="cake__sparkles" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i></div>
+              </div>
+
+              <div class="cake-stand" aria-hidden="true">
+                <span class="cake-stand__plate"></span>
+                <span class="cake-stand__stem"></span>
+                <span class="cake-stand__base"></span>
+                <span class="cake-stand__shadow"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cake-ui">
+            <button class="btn btn--primary" id="wishBtn" type="button">
+              Make a Wish <span class="btn__icon" aria-hidden="true">🕯️</span>
+            </button>
+            <p class="cake-hint">Drag the cake to spin it &nbsp;·&nbsp; 3 candles for 3 wishes</p>
+            <p class="cake-message" id="wishMessage" role="status" aria-live="polite" hidden>
+              <span aria-hidden="true">✨</span> May all your wishes come true, Konccet! <span aria-hidden="true">✨</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= LETTER ================= -->
+      <section class="section letter-section" id="letter">
+        <div class="section__heading" data-reveal>
+          <p class="eyebrow">A little surprise</p>
+          <h2>Something I Wrote <span class="script">For You</span></h2>
+          <p class="section__lead">Tap the envelope, sayang. Ada surat kecil yang sudah menunggu untuk dibaca.</p>
+        </div>
+
+        <div class="letter-stage" data-reveal>
+          <div class="letter-glow" aria-hidden="true"></div>
+
+          <div class="envelope-wrap" id="envelopeWrap">
+            <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="loveLetter" aria-label="Tap to open — buka surat cinta untuk Konccet">
+              <span class="envelope__back"></span>
+              <span class="envelope__paper-peek"></span>
+              <span class="envelope__front"></span>
+              <span class="envelope__flap"></span>
+              <span class="envelope__seal" aria-hidden="true">♥</span>
+              <span class="envelope__hint"><span class="envelope__hint-text">Tap to open</span> <i aria-hidden="true">♡</i></span>
+            </button>
+
+            <article class="love-letter" id="loveLetter" aria-hidden="true">
+              <button class="love-letter__close" id="letterClose" type="button" aria-label="Tutup surat">×</button>
+              <div class="love-letter__top">
+                <span>to my favorite person</span>
+                <span aria-hidden="true">♡</span>
+              </div>
+              <p class="love-letter__salutation">Happy Birthday, Konccet! ❤️</p>
+              <p>Selamat ulang tahun, Konccet.</p>
+              <p>Semoga di usia yang baru ini, kamu selalu diberikan kesehatan, kebahagiaan, dan kemudahan dalam setiap urusan. Semoga apa yang sedang kamu usahakan bisa tercapai dan segala rencana ke depan berjalan dengan baik.</p>
+              <p>Terima kasih sudah menjadi bagian dari hidupku. Semoga kita bisa terus saling mendukung dan menjalani banyak hal bersama.</p>
+              <p>Tetap jadi diri sendiri, terus berkembang, dan jangan lupa menikmati setiap proses yang kamu jalani.</p>
+              <p>Selamat bertambah usia. Semoga tahun ini menjadi tahun yang lebih baik dari sebelumnya.</p>
+              <p class="love-letter__closing">Happy Birthday, Konccet! I Love You! ❤️</p>
+              <p class="love-letter__signature">with all my love,<br><span>always yours</span></p>
+              <div class="love-letter__hearts" aria-hidden="true"><span>♥</span><span>♥</span><span>♥</span></div>
+            </article>
+          </div>
+
+          <p class="letter-hint" id="letterHint">A letter, sealed with love — tap the envelope ♡</p>
+        </div>
+      </section>
+
+      <!-- ================= GALLERY ================= -->
+      <section class="section gallery-section" id="gallery">
+        <div class="section__heading" data-reveal>
+          <p class="eyebrow">Little moments</p>
+          <h2>Our Memory <span class="script">Wall</span></h2>
+          <p class="section__lead">Potongan-potongan kecil yang selalu berhasil membuatku tersenyum. And I hope we keep making more.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="memory memory--a" data-reveal data-tilt>
+            <div class="polaroid">
+              <span class="polaroid__tape" aria-hidden="true"></span>
+              <div class="polaroid__photo">
+                <img src="assets/images/memory1.jpg" alt="Kenangan pertama Konccet dan aku" loading="lazy">
+                <div class="photo-fallback" aria-hidden="true"><span>♡</span><p>our sweet<br>memory</p></div>
+              </div>
+              <figcaption>
+                <span class="polaroid__caption">where it all began</span>
+                <span class="polaroid__date">with you, always</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure class="memory memory--b" data-reveal data-tilt>
+            <div class="polaroid">
+              <span class="polaroid__tape" aria-hidden="true"></span>
+              <div class="polaroid__photo">
+                <img src="assets/images/memory2.jpg" alt="Momen lucu bersama Konccet" loading="lazy">
+                <div class="photo-fallback" aria-hidden="true"><span>♡</span><p>our little<br>adventure</p></div>
+              </div>
+              <figcaption>
+                <span class="polaroid__caption">that day we laughed too much</span>
+                <span class="polaroid__date">my favorite kind of day</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure class="memory memory--c" data-reveal data-tilt>
+            <div class="polaroid">
+              <span class="polaroid__tape" aria-hidden="true"></span>
+              <div class="polaroid__photo">
+                <img src="assets/images/memory3.jpg" alt="Momen hangat bersama Konccet" loading="lazy">
+                <div class="photo-fallback" aria-hidden="true"><span>♡</span><p>warm little<br>moments</p></div>
+              </div>
+              <figcaption>
+                <span class="polaroid__caption">just us, being us</span>
+                <span class="polaroid__date">soft &amp; happy</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure class="memory memory--d" data-reveal data-tilt>
+            <div class="polaroid">
+              <span class="polaroid__tape" aria-hidden="true"></span>
+              <div class="polaroid__photo">
+                <img src="assets/images/memory4.jpg" alt="Kenangan indah bersama Konccet" loading="lazy">
+                <div class="photo-fallback" aria-hidden="true"><span>♡</span><p>to be<br>continued…</p></div>
+              </div>
+              <figcaption>
+                <span class="polaroid__caption">and many more to come</span>
+                <span class="polaroid__date">our story isn't over</span>
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+
+        <p class="gallery-note" data-reveal>Replace the photos inside <code>assets/images/</code> with our favorite memories ♡</p>
+      </section>
+
+      <!-- ================= FINALE ================= -->
+      <section class="finale" id="finale">
+        <canvas class="finale__canvas" id="fireworksCanvas" aria-hidden="true"></canvas>
+        <div class="finale__stars" aria-hidden="true">
+          <span>✦</span><span>✧</span><span>✦</span><span>♥</span><span>✦</span><span>✧</span><span>♥</span><span>✦</span>
+        </div>
+
+        <div class="finale__content" data-reveal>
+          <p class="eyebrow eyebrow--light">One more time, with feeling</p>
+          <h2>Once Again,<br><span class="script">Happy Birthday</span><br>Konccet!</h2>
+          <p class="finale__text">May your new year be filled with gentle days, loud laughter, and every little thing that makes your heart feel full.</p>
+          <button class="btn btn--light" id="celebrateAgain" type="button">
+            Celebrate Again <span class="btn__icon" aria-hidden="true">🎉</span>
+          </button>
+          <p class="finale__closing">Made with Love, Just for You <span aria-hidden="true">❤️</span></p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>Konccet's day · 12.12 <span aria-hidden="true">♡</span> a tiny digital gift, wrapped in love</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <noscript>
+    <div class="noscript">Aktifkan JavaScript untuk membuka kejutan ulang tahun Konccet ♡</div>
+  </noscript>
+</body>
+</html>
